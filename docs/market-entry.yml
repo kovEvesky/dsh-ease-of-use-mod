@@ -1,0 +1,7 @@
+url: https://github.com/kovEvesky/dsh-ease-of-use-mod
+name: kovEvesky/dsh-ease-of-use-mod
+category: ui
+description:
+  en: Adds a tree-shaped model navigator beside the model selector, with recently used models pinned at the top.
+  zh: 在模型选择器旁增加树状模型导航，并将最近使用的模型固定在顶部。
+icon: https://raw.githubusercontent.com/kovEvesky/dsh-ease-of-use-mod/main/assets/icon-180.png

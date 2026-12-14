@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "dsh易用性mod",
+    "description": "在模型选择器左侧提供树状导航，顶部固定最近使用的模型，解决模型过多难以查找的问题。",
+    "detail": "docs/DETAIL.md"
+  },
+  "easeNav": {
+    "trigger": "模型导航",
+    "search": "搜索模型…",
+    "recent": "最近使用",
+    "loading": "正在读取模型列表…",
+    "noMatch": "没有匹配的模型",
+    "hint": "点击即切换 · 与原生菜单同步"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "Dsh ease of use mod",
+    "description": "Adds a tree-shaped model navigator beside the composer's model selector, with recently used models pinned on top.",
+    "detail": "docs/DETAIL.md"
+  },
+  "easeNav": {
+    "trigger": "Model navigator",
+    "search": "Search models…",
+    "recent": "Recently used",
+    "loading": "Reading the model list…",
+    "noMatch": "No matching model",
+    "hint": "Click to switch · synced with the native menu"
+  }
+}

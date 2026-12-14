@@ -1,0 +1,5 @@
+# Register the model navigator UI plugin. Host side has no behaviour: the
+# whole feature lives in ./client.js and reaches the page through slots.
+- insert:
+    - id: dsh-ease-of-use-mod
+      name: dsh-ease-of-use-mod

@@ -1,0 +1,53 @@
+{
+  "name": "dsh-ease-of-use-mod",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Adds a tree-shaped model navigator beside the model selector, with recently used models pinned at the top.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "screenshots.json",
+    "assets"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "model-selector",
+    "ease-of-use"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kovEvesky/dsh-ease-of-use-mod.git"
+  },
+  "homepage": "https://github.com/kovEvesky/dsh-ease-of-use-mod#readme",
+  "bugs": {
+    "url": "https://github.com/kovEvesky/dsh-ease-of-use-mod/issues"
+  }
+}
