@@ -2,7 +2,8 @@
 
 DeepSeek Harness（DSH）插件的模型导航增强：在模型选择器左侧加一个树状导航，并在顶部固定最近使用的模型，解决「模型太多不好找」。
 
-![预览](docs/preview.png)
+<img width="1126" height="661" alt="image" src="https://github.com/user-attachments/assets/12084ace-9145-467c-99fa-fa585c5079f5" />
+
 
 ## 功能
 
