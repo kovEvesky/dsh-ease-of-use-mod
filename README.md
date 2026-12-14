@@ -50,6 +50,10 @@ dsh plugin --profile <profile> add <本仓库绝对路径>
 - 加载失败时面板内会显示错误与当前状态；切换进行中会临时禁用点击。
 - 更多细节见 [docs/DETAIL.md](docs/DETAIL.md)。
 
+## 更新日志
+
+见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 回滚
 
 在插件管理中停用即时生效；移除插件会还原 profile 的配置与依赖。

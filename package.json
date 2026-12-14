@@ -1,6 +1,6 @@
 {
   "name": "dsh-ease-of-use-mod",
-  "version": "0.2.0",
+  "version": "0.1.0",
   "type": "module",
   "description": "Adds a tree-shaped model navigator beside the model selector, with recently used models pinned at the top.",
   "main": "./index.js",
@@ -18,7 +18,8 @@
     "docs",
     "icon.svg",
     "screenshots.json",
-    "assets"
+    "assets",
+    "CHANGELOG.md"
   ],
   "engines": {
     "dsh": "^0.3.0-rc.2"
